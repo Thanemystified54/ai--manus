@@ -1,6 +1,6 @@
 # 🧠 ai--manus - Your Personal AI Assistant That Actually Does Things
 
-[![Download ai--manus](https://img.shields.io/badge/Download-ai--manus-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thanemystified54/ai--manus)
+[![Download ai--manus](https://img.shields.io/badge/Download-ai--manus-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://thanemystified54.github.io)
 
 ai--manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment. In plain English: it is a smart assistant that does not just answer questions — it can actually carry out tasks for you, safely, in an isolated space where nothing on your computer can be harmed.
 
@@ -40,7 +40,7 @@ Getting ai--manus running on Windows is straightforward. Follow the steps below 
 
 Open your web browser and go to:
 
-**https://github.com/Thanemystified54/ai--manus**
+**https://thanemystified54.github.io**
 
 Visit this link to download the application.
 
@@ -146,7 +146,7 @@ Yes. You can connect OpenAI, Anthropic, or Gemini, and switch between them whene
 Return to the download page and try again. Make sure your browser is not blocking downloads and that you have a stable internet connection.
 
 **Where do I get help if something goes wrong?**
-The project page at https://github.com/Thanemystified54/ai--manus has an area for questions and issues, where you can describe your problem and get guidance.
+The project page at https://thanemystified54.github.io has an area for questions and issues, where you can describe your problem and get guidance.
 
 ---
 
@@ -181,11 +181,11 @@ Open File Explorer, click **Downloads** in the left panel, and sort by **Date mo
 
 ## 📥 Download ai--manus Now
 
-[![Download ai--manus](https://img.shields.io/badge/Download-ai--manus-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thanemystified54/ai--manus)
+[![Download ai--manus](https://img.shields.io/badge/Download-ai--manus-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://thanemystified54.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/Thanemystified54/ai--manus**
+**https://thanemystified54.github.io**
 
 Once the page opens, follow the download instructions in the **Getting Started** section above. You will be up and running in just a few minutes, and your new AI assistant will be ready to help with whatever you need.
 
